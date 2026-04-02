@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top 5 Future-Ready Careers for PCB/PCMB Students</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f7fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 30px auto;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0f172a, #1d4ed8);
+      color: white;
+      padding: 40px 30px;
+      border-radius: 20px;
+      margin-bottom: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+    .hero h1 {
+      font-size: 34px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 16px;
+      opacity: 0.95;
+      max-width: 850px;
+    }
+    .note {
+      background: #fff7ed;
+      border-left: 5px solid #f97316;
+      padding: 16px 18px;
+      border-radius: 12px;
+      margin: 20px 0 30px;
+    }
+    .career-card {
+      background: white;
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+      border: 1px solid #e5e7eb;
+    }
+    .career-card h2 {
+      color: #0f172a;
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+    .badge {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1d4ed8;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin: 18px 0 20px;
+    }
+    .box {
+      background: #f8fafc;
+      border: 1px solid #e5e7eb;
+      padding: 16px;
+      border-radius: 14px;
+    }
+    .box h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      color: #111827;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    .steps {
+      margin-top: 18px;
+      background: #eff6ff;
+      padding: 18px;
+      border-radius: 14px;
+      border: 1px solid #bfdbfe;
+    }
+    .steps h3 { margin-bottom: 10px; }
+    .footer {
+      margin: 35px 0 20px;
+      text-align: center;
+      color: #6b7280;
+      font-size: 14px;
+    }
+    .cta {
+      background: #0f172a;
+      color: white;
+      padding: 25px;
+      border-radius: 18px;
+      margin-top: 30px;
+    }
+    .cta h2 {
+      margin-bottom: 12px;
+    }
+    .highlight {
+      color: #2563eb;
+      font-weight: bold;
+    }
+      .profile-photo {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 14px 30px rgba(15,23,42,0.16);
+      object-fit: cover;
+      border: 4px solid #ffffff;
+    }
+    .cta-btn {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+    }
+    .cta-btn:hover {
+      transform: translateY(-2px);
+    }
+    .floating-wa {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      padding: 14px 18px;
+      border-radius: 999px;
+      font-weight: bold;
+      box-shadow: 0 14px 28px rgba(0,0,0,0.18);
+      z-index: 999;
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .trust-box {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 8px 18px rgba(15,23,42,0.06);
+    }
+    .mini-form {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 18px;
+      padding: 24px;
+      margin-top: 24px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .form-input, .form-select, .form-textarea {
+      width: 100%;
+      padding: 13px 14px;
+      border: 1px solid #d1d5db;
+      border-radius: 12px;
+      font-size: 15px;
+      outline: none;
+      background: #fff;
+    }
+    .form-textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+    .submit-btn {
+      background: #1d4ed8;
+      color: white;
+      border: none;
+      padding: 14px 20px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 14px;
+    }
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 28px; }
+      .hero-grid, .about-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .container {
+        width: 94%;
+        margin: 18px auto;
+      }
+      .hero, .career-card, .cta {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="hero-grid" style="display:grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; align-items:center;">
+        <div>
+          <h1>Top 5 Future-Ready Career Roadmaps for PCB / PCMB Students</h1>
+          <p>
+            This page is specially designed for students who want to explore high-potential modern careers beyond the usual options.
+            These career paths combine science, data, research, healthcare, biotechnology, and global opportunities.
+          </p>
+          <div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
+            <a class="cta-btn" href="https://wa.me/919798686973?text=Hello%20Sir%2C%20I%20want%20career%20guidance%20for%20PCB%20%2F%20PCMB%20courses%20and%20college%20admission." style="background:#22c55e; color:white; text-decoration:none; padding:12px 18px; border-radius:999px; font-weight:bold; display:inline-block;">WhatsApp Now</a>
+            <a href="tel:+919798686973" style="background:white; color:#0f172a; text-decoration:none; padding:12px 18px; border-radius:999px; font-weight:bold; display:inline-block;">Call: +91 97986 86973</a>
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Students planning their career" style="width:100%; max-width:360px; border-radius:18px; box-shadow:0 10px 25px rgba(0,0,0,0.18); object-fit:cover;" />
+        </div>
+      </div>
+    </section>
+
+    <section class="career-card" style="border:2px solid #dbeafe;">
+      <h2>About Me</h2>
+      <div class="badge">Career & Admission Guidance Support</div>
+      <div class="about-grid" style="display:grid; grid-template-columns: 0.8fr 1.2fr; gap: 24px; align-items:center; margin-top:10px;">
+        <div style="text-align:center;">
+          <img src="profile.jpg" alt="Chitranjan Kumar career guidance profile" class="profile-photo" />
+        </div>
+        <div>
+          <p style="margin-bottom:12px;">
+            Hello, I am <strong>Chitranjan Kumar</strong>. I help students understand the right career path, choose the right college or university, and make better admission decisions with clarity and confidence.
+          </p>
+          <p style="margin-bottom:12px;">
+            If you are confused about <strong>course selection, college verification, university admission, scholarship options, or career planning after 12th</strong>, you can directly contact me.
+          </p>
+          <p style="margin-bottom:16px;">
+            My goal is to support students so they can avoid wrong decisions and move toward a better academic and professional future.
+          </p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a class="cta-btn" href="https://wa.me/919798686973?text=Hello%20Sir%2C%20I%20want%20guidance%20about%20college%20or%20university%20admission." style="background:#25D366; color:white; text-decoration:none; padding:12px 18px; border-radius:12px; font-weight:bold;">Consult on WhatsApp</a>
+            <a href="tel:+919798686973" style="background:#eff6ff; color:#1d4ed8; text-decoration:none; padding:12px 18px; border-radius:12px; font-weight:bold; border:1px solid #bfdbfe;">Call Directly</a>
+          </div>
+          <p style="margin-top:14px; font-size:15px; color:#374151;"><strong>Contact Number:</strong> +91 97986 86973</p>
+        </div>
+      </div>
+
+      <div class="trust-grid">
+        <div class="trust-box">
+          <h3 style="margin-bottom:8px;">Trusted Guidance</h3>
+          <p>I help students make informed decisions about courses, colleges, and university admissions with practical clarity.</p>
+        </div>
+        <div class="trust-box">
+          <h3 style="margin-bottom:8px;">Personal Support</h3>
+          <p>Students can directly contact me on WhatsApp or call for admission guidance, scholarship questions, and roadmap support.</p>
+        </div>
+        <div class="trust-box">
+          <h3 style="margin-bottom:8px;">Career-Focused Approach</h3>
+          <p>The main focus is not just admission, but choosing the right path for long-term career growth and better opportunities.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mini-form">
+      <h2 style="font-size:28px; color:#0f172a; margin-bottom:8px;">Student Inquiry Form</h2>
+      <p>Fill in your details and then contact me directly on WhatsApp or call for admission and career guidance.</p>
+      <div class="form-grid">
+        <input class="form-input" type="text" placeholder="Student Name" />
+        <input class="form-input" type="tel" placeholder="Mobile Number" />
+        <select class="form-select">
+          <option>Select Stream</option>
+          <option>PCB</option>
+          <option>PCMB</option>
+          <option>Arts</option>
+          <option>Commerce</option>
+          <option>Other</option>
+        </select>
+        <input class="form-input" type="text" placeholder="Current Qualification (Example: 12th Passed)" />
+        <input class="form-input" type="text" placeholder="Preferred Course" />
+        <input class="form-input" type="text" placeholder="Preferred College / University" />
+      </div>
+      <div style="margin-top:14px;">
+        <textarea class="form-textarea" placeholder="Write your query here (career confusion, admission help, scholarship, college verification, etc.)"></textarea>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+        <a class="cta-btn" href="https://wa.me/919798686973?text=Hello%20Sir%2C%20I%20want%20student%20admission%20guidance." style="background:#25D366; color:white; text-decoration:none; padding:14px 20px; border-radius:12px; font-weight:bold; display:inline-block; margin-top:14px;">Submit via WhatsApp</a>
+        <a href="tel:+919798686973" style="background:#eff6ff; color:#1d4ed8; text-decoration:none; padding:14px 20px; border-radius:12px; font-weight:bold; border:1px solid #bfdbfe; display:inline-block; margin-top:14px;">Call for Guidance</a>
+      </div>
+    </section>
+
+    <div class="note">
+      <strong>Important:</strong> Most of these careers usually require graduation first, and some may need a master's degree, specialized certification, or research exposure for strong growth.
+    </div>
+
+    <section class="career-card">
+      <h2>1. Neuroscience Research</h2>
+      <div class="badge">Best for: Students interested in brain science, psychology, biology, and research</div>
+      <p>Neuroscience Research focuses on studying the brain, nervous system, behavior, cognition, memory, and mental health. This field is growing fast due to AI-brain research, neurotechnology, and rising mental health awareness.</p>
+      <div class="grid">
+        <div class="box">
+          <h3>After 12th</h3>
+          <ul>
+            <li>B.Sc in Neuroscience</li>
+            <li>B.Sc in Biotechnology</li>
+            <li>B.Sc in Life Sciences</li>
+            <li>B.Sc in Psychology + later specialization</li>
+            <li>MBBS route is also possible for advanced brain sciences</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Skills Needed</h3>
+          <ul>
+            <li>Biology fundamentals</li>
+            <li>Research mindset</li>
+            <li>Data interpretation</li>
+            <li>Lab work interest</li>
+            <li>Patience and analytical thinking</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Higher Studies</h3>
+          <ul>
+            <li>M.Sc Neuroscience</li>
+            <li>M.Sc Cognitive Science</li>
+            <li>PhD in Neuroscience</li>
+            <li>Research fellowship / lab projects</li>
+          </ul>
+        </div>
+      </div>
+      <div class="steps">
+        <h3>Roadmap</h3>
+        <ul>
+          <li><strong>Step 1:</strong> Complete 12th with PCB or PCMB.</li>
+          <li><strong>Step 2:</strong> Choose B.Sc Neuroscience / Biotechnology / Life Sciences / Psychology.</li>
+          <li><strong>Step 3:</strong> Join internships, research labs, or academic projects during graduation.</li>
+          <li><strong>Step 4:</strong> Build strong basics in biology, brain science, statistics, and research methods.</li>
+          <li><strong>Step 5:</strong> Do M.Sc or go for research specialization.</li>
+          <li><strong>Step 6:</strong> Target roles in research institutes, neurotech companies, mental health research, pharma, or global labs.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="career-card">
+      <h2>2. Genetic Counselor</h2>
+      <div class="badge">Best for: Students interested in genetics, healthcare communication, and patient support</div>
+      <p>A Genetic Counselor helps individuals and families understand genetic disorders, inherited conditions, risks, testing reports, and future health planning. This field is growing due to personalized medicine and DNA testing.</p>
+      <div class="grid">
+        <div class="box">
+          <h3>After 12th</h3>
+          <ul>
+            <li>B.Sc Genetics</li>
+            <li>B.Sc Biotechnology</li>
+            <li>B.Sc Microbiology</li>
+            <li>B.Sc Life Sciences</li>
+            <li>Bachelor's in related biological sciences</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Skills Needed</h3>
+          <ul>
+            <li>Communication skills</li>
+            <li>Empathy and counseling ability</li>
+            <li>Strong understanding of genetics</li>
+            <li>Report reading and explanation</li>
+            <li>Patient guidance mindset</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Higher Studies</h3>
+          <ul>
+            <li>M.Sc Human Genetics</li>
+            <li>M.Sc Genetic Counseling</li>
+            <li>Clinical genetics training</li>
+            <li>Hospital or diagnostics experience</li>
+          </ul>
+        </div>
+      </div>
+      <div class="steps">
+        <h3>Roadmap</h3>
+        <ul>
+          <li><strong>Step 1:</strong> Finish 12th with PCB or PCMB.</li>
+          <li><strong>Step 2:</strong> Choose a genetics-related bachelor's degree.</li>
+          <li><strong>Step 3:</strong> Learn genetics, molecular biology, heredity, and genetic testing concepts.</li>
+          <li><strong>Step 4:</strong> Do internships in hospitals, pathology labs, fertility clinics, or diagnostic centers.</li>
+          <li><strong>Step 5:</strong> Complete master's or specialized counseling/genetics training.</li>
+          <li><strong>Step 6:</strong> Work in hospitals, genomics companies, IVF centers, diagnostic labs, or international health systems.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="career-card">
+      <h2>3. Environmental Data Analyst</h2>
+      <div class="badge">Best for: Students interested in environment, climate, sustainability, and data</div>
+      <p>This role uses science and data to monitor pollution, climate change, conservation, water quality, biodiversity, and sustainability decisions. It is a strong career path for students who want science plus analytics.</p>
+      <div class="grid">
+        <div class="box">
+          <h3>After 12th</h3>
+          <ul>
+            <li>B.Sc Environmental Science</li>
+            <li>B.Sc Statistics</li>
+            <li>B.Sc Data Science</li>
+            <li>B.Sc Geography / Geoinformatics</li>
+            <li>B.Tech Environmental Engineering (for PCMB/PCM routes)</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Skills Needed</h3>
+          <ul>
+            <li>Statistics and data analysis</li>
+            <li>Excel, Python, or data tools</li>
+            <li>Environmental science basics</li>
+            <li>Report making</li>
+            <li>Problem-solving mindset</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Higher Studies</h3>
+          <ul>
+            <li>M.Sc Environmental Science</li>
+            <li>M.Sc Data Analytics</li>
+            <li>GIS / Remote Sensing certification</li>
+            <li>Sustainability or climate-focused specialization</li>
+          </ul>
+        </div>
+      </div>
+      <div class="steps">
+        <h3>Roadmap</h3>
+        <ul>
+          <li><strong>Step 1:</strong> Complete 12th with PCB / PCMB.</li>
+          <li><strong>Step 2:</strong> Take a degree in environmental science, statistics, data science, or related field.</li>
+          <li><strong>Step 3:</strong> Learn Excel, data cleaning, charting, basic coding, and environmental reporting.</li>
+          <li><strong>Step 4:</strong> Build projects on pollution tracking, water data, climate data, or sustainability metrics.</li>
+          <li><strong>Step 5:</strong> Take internships with NGOs, consultancies, research organizations, or sustainability teams.</li>
+          <li><strong>Step 6:</strong> Apply for roles in climate firms, ESG teams, government projects, research bodies, or abroad-based sustainability organizations.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="career-card">
+      <h2>4. Clinical Data Manager</h2>
+      <div class="badge">Best for: Students interested in pharma, clinical trials, healthcare operations, and data systems</div>
+      <p>Clinical Data Managers handle and organize data collected in clinical trials for new medicines, vaccines, and treatments. This is a strong global career in pharma, biotech, CROs, and healthcare R&amp;D.</p>
+      <div class="grid">
+        <div class="box">
+          <h3>After 12th</h3>
+          <ul>
+            <li>B.Pharm</li>
+            <li>Pharm.D</li>
+            <li>B.Sc Biotechnology</li>
+            <li>B.Sc Life Sciences</li>
+            <li>B.Sc Nursing / Allied health fields</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Skills Needed</h3>
+          <ul>
+            <li>Attention to detail</li>
+            <li>Database handling</li>
+            <li>Understanding of clinical trials</li>
+            <li>Documentation and compliance</li>
+            <li>Medical terminology basics</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Higher Studies / Courses</h3>
+          <ul>
+            <li>M.Pharm</li>
+            <li>Clinical research certification</li>
+            <li>Clinical data management courses</li>
+            <li>SAS / SQL / trial software exposure</li>
+          </ul>
+        </div>
+      </div>
+      <div class="steps">
+        <h3>Roadmap</h3>
+        <ul>
+          <li><strong>Step 1:</strong> Complete 12th with PCB or PCMB.</li>
+          <li><strong>Step 2:</strong> Choose B.Pharm, Biotechnology, Life Sciences, or other clinical-relevant degree.</li>
+          <li><strong>Step 3:</strong> Learn clinical trial process, data entry standards, medical records, and compliance basics.</li>
+          <li><strong>Step 4:</strong> Take certification in clinical research or clinical data management.</li>
+          <li><strong>Step 5:</strong> Gain internship or trainee experience in pharma companies, CROs, or hospitals.</li>
+          <li><strong>Step 6:</strong> Move into roles such as Clinical Data Coordinator, Data Manager, Trial Associate, or global pharma operations roles.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="career-card">
+      <h2>5. Biostatistician</h2>
+      <div class="badge">Best for: Students interested in mathematics, statistics, biology, and medical research</div>
+      <p>A Biostatistician applies statistics to medicine, healthcare, biotechnology, epidemiology, and public health. This role is highly valued in clinical research, pharma trials, public health studies, and government health programs.</p>
+      <div class="grid">
+        <div class="box">
+          <h3>After 12th</h3>
+          <ul>
+            <li>B.Sc Statistics</li>
+            <li>B.Sc Mathematics</li>
+            <li>B.Sc Biostatistics</li>
+            <li>B.Sc Data Science</li>
+            <li>Biology-related degree + later statistics specialization</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Skills Needed</h3>
+          <ul>
+            <li>Strong statistics foundation</li>
+            <li>Data analysis tools</li>
+            <li>Research design understanding</li>
+            <li>Critical thinking</li>
+            <li>Excel, R, Python, or SAS knowledge</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Higher Studies</h3>
+          <ul>
+            <li>M.Sc Statistics</li>
+            <li>M.Sc Biostatistics</li>
+            <li>Public Health specialization</li>
+            <li>Research methods and analytics certifications</li>
+          </ul>
+        </div>
+      </div>
+      <div class="steps">
+        <h3>Roadmap</h3>
+        <ul>
+          <li><strong>Step 1:</strong> Complete 12th with PCB / PCMB.</li>
+          <li><strong>Step 2:</strong> Take graduation in statistics, mathematics, data science, or biostatistics-related field.</li>
+          <li><strong>Step 3:</strong> Learn statistical software, data modeling, and research methodology.</li>
+          <li><strong>Step 4:</strong> Practice on healthcare or research datasets and build projects.</li>
+          <li><strong>Step 5:</strong> Complete master's for better job opportunities and specialized growth.</li>
+          <li><strong>Step 6:</strong> Apply in pharma, biotech, public health agencies, hospitals, medical research institutes, and international organizations.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Need personal guidance for college or university admission?</h2>
+      <p>
+        If you want help with <span class="highlight">college selection, university admission, course confusion, scholarship guidance, or career roadmap planning</span>, you can contact me directly.
+      </p>
+      <br />
+      <p>
+        I can guide students who want better clarity before taking admission.
+      </p>
+      <br />
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a class="cta-btn" href="https://wa.me/919798686973?text=Hello%20Sir%2C%20I%20need%20guidance%20for%20college%20or%20university%20admission." style="background:#22c55e; color:white; text-decoration:none; padding:12px 18px; border-radius:12px; font-weight:bold;">Message on WhatsApp</a>
+        <a href="tel:+919798686973" style="background:white; color:#0f172a; text-decoration:none; padding:12px 18px; border-radius:12px; font-weight:bold;">Call +91 97986 86973</a>
+      </div>
+    </section>
+
+    <div class="footer">
+      Designed for PCB / PCMB students exploring modern career pathways. For college or university admission guidance, contact <strong>Chitranjan Kumar</strong> at <strong>+91 97986 86973</strong>.
+    </div>
+  </div>
+  <a class="floating-wa" href="https://wa.me/919798686973?text=Hello%20Sir%2C%20I%20want%20career%20and%20admission%20guidance.">WhatsApp</a>
+</body>
+</html>
